@@ -11,7 +11,7 @@ struct ChatMessage: Identifiable {
 class ChatViewModel: ObservableObject {
     @Published var messages: [ChatMessage] = []
     @Published var inputText: String = ""
-    private let openAIAPIKey = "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"
+    private let openAIAPIKey = ProcessInfo.processInfo.environment["OPENAI_API_KEY"] ?? "YOUR_API_KEY_HERE"
 
     func sendMessage() {
         let userMessage = ChatMessage(text: inputText, isUser: true)
