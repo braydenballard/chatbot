@@ -4,7 +4,7 @@
  let package = Package(
      name: "AIChatbotApp",
      platforms: [
-         .iOS(.v15)
+         .iOS(.v16)
      ],
      products: [
          .executable(
