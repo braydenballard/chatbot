@@ -21,7 +21,7 @@ struct VillageView: View {
     var body: some View {
         GeometryReader { geo in
             ZStack {
-                VillageBackground()
+                VillageBackground(agents: store.agents)
 
                 ForEach(store.agents) { agent in
                     AgentSpriteView(agent: agent)
